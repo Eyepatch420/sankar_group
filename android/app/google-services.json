@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "417697803983",
+    "project_id": "testbase-fae2b",
+    "storage_bucket": "testbase-fae2b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:417697803983:android:ea3127fa5090f79f40d1ba",
+        "android_client_info": {
+          "package_name": "com.example.sankar_group"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBV7IaQ1L03TlwL_oMaLVItLahnSQeevbI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
